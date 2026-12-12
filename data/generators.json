@@ -1,0 +1,274 @@
+[
+ {
+  "source_id": "koboyo-page-mascot",
+  "name": "Koboyo page-mascot",
+  "integration": [
+   "npm component",
+   "agent skill",
+   "static sprite sheets"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": false,
+  "open_source": "https://github.com/nilbuild/page-mascot (MIT)",
+  "how": "npm i page-mascot; <Mascot directions='/mascots/fox-directions.webp' reactions='/mascots/fox-reactions.webp' size={140} />. New characters: `npx skills add nilbuild/page-mascot --skill page-mascot`, then `/page-mascot a chibi otter holding a padel racket`. This needs an image tool (Codex built-in or OPENAI_API_KEY), or use the prompts file in any chat UI. Output = two aligned 3x3 sprite sheets.",
+  "output": "webp sprite sheets + React component",
+  "live_preview_for_site": "Render <Mascot> on each card; it follows the cursor.",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "dicebear",
+  "name": "DiceBear",
+  "integration": [
+   "HTTP API",
+   "npm (@dicebear/core + @dicebear/collection)",
+   "CLI",
+   "self-host"
+  ],
+  "api": "https://api.dicebear.com/11.x/{style}/{svg|png|webp|avif|jpg|json}?seed=...",
+  "url_params": "seed, flip, rotate, scale, borderRadius, backgroundColor, tags, animation=true, animationSpeed, animationDelay + per-style options (GET /11.x/{style}/options.json)",
+  "iframe": false,
+  "open_source": "https://github.com/dicebear/dicebear (MIT)",
+  "how": "Style list: GET https://api.dicebear.com/11.x. For a commercial site, use the npm library or self-host (the hosted API is free for non-commercial use).",
+  "output": "SVG (animated for some styles)",
+  "live_preview_for_site": "<img src> with a user-typed seed",
+  "licence": "Per style"
+ },
+ {
+  "source_id": "kodama",
+  "name": "Kodama",
+  "integration": [
+   "HTTP API",
+   "npm kodama-id",
+   "React"
+  ],
+  "api": "https://api.kodama.sh/{name}",
+  "url_params": "size, shape(circle|squircle|square), background(gradient|solid), mood(happy,surprised,sleepy,cool,cheeky), detailLevel, depth, animations(blink,float,sway,eyeWander,eyebrowBounce,glance,entrance)",
+  "iframe": false,
+  "open_source": "https://github.com/chroxify/kodama (MIT)",
+  "how": "<img src='https://api.kodama.sh/Padelaso?size=128&animations=blink,float'>",
+  "output": "animated SVG",
+  "live_preview_for_site": "img tag",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "blob-atelier",
+  "name": "Blob Atelier",
+  "integration": [
+   "web component <agent-mascot>",
+   "URL hash state",
+   "single HTML file"
+  ],
+  "api": null,
+  "url_params": "#series=animals&shape=cat&material=knit&color=bubblegum&acc=beret&accColor=tomato",
+  "iframe": true,
+  "open_source": "https://github.com/victoriawu-77/blob-atelier (MIT)",
+  "how": "Embed agent-mascot.js and use <agent-mascot>, or iframe the studio with a hash state. Exports SVG/PNG/GIF/WebM. 8 agent states (listening, thinking, talking...).",
+  "output": "web component / SVG / PNG / GIF / WebM",
+  "live_preview_for_site": "web component",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "open-mascot-studio",
+  "name": "Open Mascot Studio",
+  "integration": [
+   "npm open-mascot",
+   "open-mascot-react-native",
+   "JSON definition"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": true,
+  "open_source": "https://github.com/0oooh/open-mascot-studio (MIT)",
+  "how": "createDefinition({name, shape, color, renderMode:'projected-3d'}); createMascot('#el',{definition, animation:'idle'}); mascot.play('happy'). The studio exports the same JSON.",
+  "output": "SVG runtime (web + React Native)",
+  "live_preview_for_site": "JS runtime",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "maskot",
+  "name": "Maskot",
+  "integration": [
+   "browser studio",
+   "open source"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": true,
+  "open_source": "https://github.com/ExtraBinoss/Maskot (MIT)",
+  "how": "Link or iframe https://maskot.plinka.eu; export SVG/PNG/video. Caveat: Grok-bot-inspired defaults.",
+  "output": "SVG/PNG/WebM",
+  "live_preview_for_site": "link/iframe",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "bloub",
+  "name": "Bloub",
+  "integration": [
+   "open source studio"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": true,
+  "open_source": "https://github.com/blackscythe123/bloub (MIT)",
+  "how": "Self-host. Caveat: it recreates the x.ai avatar.",
+  "output": "SVG/PNG/GIF/MP4",
+  "live_preview_for_site": "link",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "boring-avatars",
+  "name": "Boring Avatars",
+  "integration": [
+   "npm React"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": false,
+  "open_source": "https://github.com/boringdesigners/boring-avatars (MIT)",
+  "how": "<Avatar name='Padelaso' variant='beam' colors={[...]} />",
+  "output": "SVG",
+  "live_preview_for_site": "React",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "big-heads",
+  "name": "Big Heads",
+  "integration": [
+   "npm React"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": false,
+  "open_source": "https://github.com/RobertBroersma/bigheads (MIT)",
+  "how": "@bigheads/core <BigHead {...getRandomOptions()} />",
+  "output": "SVG",
+  "live_preview_for_site": "React",
+  "licence": "MIT"
+ },
+ {
+  "source_id": "react-nice-avatar",
+  "name": "React Nice Avatar",
+  "integration": [
+   "npm React"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": false,
+  "open_source": "https://github.com/dapi-labs/react-nice-avatar (MIT code; art CC BY 4.0 Micah Lanier)",
+  "how": "genConfig(seed) -> <Avatar {...config} />",
+  "output": "SVG/DOM",
+  "live_preview_for_site": "React",
+  "licence": "MIT + CC BY"
+ },
+ {
+  "source_id": "avataaars",
+  "name": "Avataaars generator",
+  "integration": [
+   "npm React 'avataaars'",
+   "DiceBear style"
+  ],
+  "api": null,
+  "url_params": "getavataaars.com uses query params for each part",
+  "iframe": true,
+  "open_source": "https://github.com/fangpenlin/avataaars-generator (MIT)",
+  "how": "Use the DiceBear avataaars style for an API.",
+  "output": "SVG/PNG",
+  "live_preview_for_site": "DiceBear",
+  "licence": "MIT code; art free use"
+ },
+ {
+  "source_id": "notion-avatar",
+  "name": "Notion Avatar Maker",
+  "integration": [
+   "web app"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": false,
+  "open_source": "https://github.com/Mayandev/notion-avatar (assets CC0, no code LICENSE)",
+  "how": "Link only (site returned 402). Use DiceBear notionists (CC0) for the API.",
+  "output": "PNG/SVG",
+  "live_preview_for_site": "DiceBear notionists",
+  "licence": "CC0 assets"
+ },
+ {
+  "source_id": "multiavatar",
+  "name": "Multiavatar",
+  "integration": [
+   "JS library",
+   "hosted API (not verified)"
+  ],
+  "api": "not verified",
+  "url_params": null,
+  "iframe": false,
+  "open_source": "https://github.com/multiavatar/Multiavatar (custom licence)",
+  "how": "Link only, because the licence forbids competing or re-packaging uses.",
+  "output": "SVG",
+  "live_preview_for_site": "link only",
+  "licence": "Multiavatar License v1.0"
+ },
+ {
+  "source_id": "robohash",
+  "name": "RoboHash",
+  "integration": [
+   "URL API",
+   "Python self-host"
+  ],
+  "api": "https://robohash.org/{text}.png",
+  "url_params": "set=set1..set6|any, bgset=bg1|bg2, size=WxH, ext .png/.jpg",
+  "iframe": false,
+  "open_source": "https://github.com/e1ven/Robohash",
+  "how": "<img src='https://robohash.org/padelaso?set=set4'>. The service returned 502 during checks.",
+  "output": "PNG/JPG",
+  "live_preview_for_site": "img (flaky)",
+  "licence": "Per set"
+ },
+ {
+  "source_id": "fimg-mascot",
+  "name": "fimg AI Mascot Generator",
+  "integration": [
+   "web UI",
+   "MCP (listed on site)"
+  ],
+  "api": "MCP mentioned on site, not verified",
+  "url_params": null,
+  "iframe": false,
+  "open_source": null,
+  "how": "Link out; free, no sign-up; styles Cartoon/Flat vector/Glossy 3D/Chibi.",
+  "output": "JPG/PNG",
+  "live_preview_for_site": "link",
+  "licence": "ToS: commercial OK"
+ },
+ {
+  "source_id": "mascotlab",
+  "name": "MascotLab",
+  "integration": [
+   "web app"
+  ],
+  "api": null,
+  "url_params": null,
+  "iframe": false,
+  "open_source": null,
+  "how": "Link out; paid credits; output owned by the user, including for merch.",
+  "output": "images/animation",
+  "live_preview_for_site": "link",
+  "licence": "ToS: you own outputs"
+ },
+ {
+  "source_id": "ideogram",
+  "name": "Ideogram",
+  "integration": [
+   "web UI",
+   "paid API"
+  ],
+  "api": "Ideogram API (paid)",
+  "url_params": null,
+  "iframe": false,
+  "open_source": "Ideogram 4.6 Dev open weights (listed on site)",
+  "how": "Character generator for consistent characters; free-plan images are public.",
+  "output": "PNG/SVG (Ideogram Vector)",
+  "live_preview_for_site": "link",
+  "licence": "ToS: outputs assigned to you"
+ }
+]

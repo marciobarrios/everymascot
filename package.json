@@ -1,0 +1,38 @@
+{
+  "name": "cast",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "predev": "node scripts/copy-ort.mjs && tsx scripts/embed.ts --if-missing",
+    "build": "next build",
+    "prebuild": "node scripts/copy-ort.mjs && tsx scripts/embed.ts --if-missing",
+    "start": "npx --yes serve@14 out -p 3000",
+    "embed": "tsx scripts/embed.ts --force",
+    "check": "tsx scripts/check-search.ts"
+  },
+  "dependencies": {
+    "@bigheads/core": "^0.3.3",
+    "@dicebear/core": "^11.2.0",
+    "@dicebear/styles": "^11.2.0",
+    "@huggingface/transformers": "^4.3.2",
+    "boring-avatars": "^2.0.4",
+    "next": "^15.5.29",
+    "page-mascot": "^0.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-nice-avatar": "^1.5.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@tailwindcss/postcss": "^4.1.11",
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "eslint": "^9.28.0",
+    "eslint-config-next": "^15.5.29",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
